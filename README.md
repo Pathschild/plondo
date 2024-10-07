@@ -1,4 +1,4 @@
-# Shared editing demo using IPFS and CRDT
+# SRPMs
 
 Links:
 
@@ -12,8 +12,8 @@ Links:
 ## Install
 
 ```
-$ git clone https://github.com/ipfs-labs/shared-editing-demo.git
-$ cd shared-editing-demo
+$ git clone https://github.com/ipfs-labs/SRPMs.git
+$ cd SRPMs
 $ npm install
 ```
 
